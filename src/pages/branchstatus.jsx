@@ -1,9 +1,8 @@
 import { useState } from "react";
 import { useStatus } from "../context/StatusContext";
-import "../style/stationreadiness.css";
-import ConfirmModal from "../components/ConfirmModal";
+import "../style/branchstatus.css";
 
-export default function StationReadiness() {
+export default function BranchStatus() {
   const [checklist, setChecklist] = useState({
     firetruck: false,
     scba: false,

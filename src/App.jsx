@@ -7,12 +7,14 @@ import Sidebar from "./components/sidenavbar";
 import Topnavbar from "./components/topnavbar";
 
 import Dashboard from "./pages/dashboard";
+import Reports from "./pages/reports";
 import EmergencyCallHistory from "./pages/emergencycallHistory";
 import Officers from "./pages/officersLoginHistory";
 import IncidentReport from "./pages/IncidentReport";
-import StationReadiness from "./pages/stationreadiness";
+import BranchStatus from "./pages/branchstatus";
 import Settings from "./pages/Settings";
 import TestPage from "./pages/TestPage";
+import ContentManagement from "./pages/ContentManagement";
 
 import { StatusProvider } from "./context/StatusContext";
 import "./layout.css";
@@ -44,11 +46,13 @@ function AppContent() {
             <main className="content-area">
               <Routes>
                 <Route path="/" element={<Dashboard />} />
+                <Route path="/reports" element={<Reports />} />
                 <Route path="/emergency-calls" element={<EmergencyCallHistory />} />
                 <Route path="/officers" element={<Officers />} />
                 <Route path="/incident-report" element={<IncidentReport />} />
-                <Route path="/station-readiness" element={<StationReadiness />} />
+                <Route path="/branch-status" element={<BranchStatus />} />
                 <Route path="/settings" element={<Settings />} />
+                <Route path="/content-management" element={<ContentManagement />} />
                 <Route path="/test" element={<TestPage />} />
               </Routes>
             </main>
